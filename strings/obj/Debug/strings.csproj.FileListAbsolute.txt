@@ -1,0 +1,7 @@
+F:\csharp-training\strings\bin\Debug\strings.exe.config
+F:\csharp-training\strings\bin\Debug\strings.exe
+F:\csharp-training\strings\bin\Debug\strings.pdb
+F:\csharp-training\strings\obj\Debug\strings.csproj.AssemblyReference.cache
+F:\csharp-training\strings\obj\Debug\strings.csproj.CoreCompileInputs.cache
+F:\csharp-training\strings\obj\Debug\strings.exe
+F:\csharp-training\strings\obj\Debug\strings.pdb
